@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>月明かりの間へ、ようこそ｜月乃の月読み鑑定</title>
+<meta name="description" content="心と縁の満ち欠けを静かに見つめる場所。恋愛・人間関係・仕事・これからの流れを、月明かりで夜道を照らすように読み解く、月乃の月読み鑑定。">
+<meta property="og:title" content="月明かりの間へ、ようこそ｜月乃">
+<meta property="og:description" content="心と縁の満ち欠けを静かに見つめる場所。月乃の月読み鑑定。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night-1:#0c1020;
+    --night-2:#161f3a;
+    --night-3:#243154;
+    --gold:#cdab6b;
+    --gold-soft:#e3c98f;
+    --ivory:#f4efe3;
+    --ivory-2:#fbf8f0;
+    --ink:#2a2a2f;
+    --ink-soft:#4d4954;
+    --card-ink:#d9d3c6;
+    --rule:#d8cdb4;
+    --max:680px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Zen Kaku Gothic New",-apple-system,sans-serif;
+    color:var(--ink);background:var(--ivory);
+    line-height:2.1;font-weight:400;-webkit-font-smoothing:antialiased;
+    letter-spacing:.03em;overflow-x:hidden;
+  }
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+  h1,h2,h3{font-family:"Shippori Mincho",serif;font-weight:600;letter-spacing:.04em;line-height:1.6}
+
+  .moon-glyph{display:inline-block;width:.9em;height:.9em;vertical-align:-.05em;margin-right:.5em;
+    border-radius:50%;
+    background:radial-gradient(circle at 64% 38%, var(--gold-soft), var(--gold) 60%, #b6914f);
+    box-shadow:inset -.18em -.05em 0 -.02em rgba(12,16,32,.78);}
+
+  /* ---------- ヒーロー（実カバー画像） ---------- */
+  .cover{
+    width:100%;height:clamp(190px,30vw,330px);
+    background:url("images/cover.jpg") center 38%/cover no-repeat;
+    background-color:var(--night-2);
+  }
+  .hero-body{
+    background:linear-gradient(180deg,var(--ivory-2),var(--ivory));
+    text-align:center;padding:0 0 76px;position:relative;
+  }
+  .avatar{
+    width:clamp(104px,22vw,132px);height:clamp(104px,22vw,132px);border-radius:50%;
+    object-fit:cover;margin-top:calc(-1 * clamp(52px,11vw,66px));position:relative;z-index:2;
+    border:4px solid var(--ivory-2);
+    box-shadow:0 12px 30px -10px rgba(40,30,10,.5), 0 0 0 1px rgba(205,171,107,.4);
+  }
+  .hero-body h1{font-size:clamp(27px,6.6vw,42px);margin:22px 0 8px;color:var(--night-2);font-weight:700;letter-spacing:.07em}
+  .sign{color:var(--gold);font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.18em;display:flex;align-items:center;justify-content:center;gap:.1em}
+  .sign .moon-glyph{width:.78em;height:.78em;margin-right:.42em}
+  .verse{font-family:"Shippori Mincho",serif;font-weight:400;font-size:clamp(15px,4vw,17px);
+    color:var(--ink);line-height:2.5;margin:32px auto 0;max-width:30em}
+  .verse .soft{color:var(--ink-soft)}
+
+  /* ---------- ボタン ---------- */
+  .cta-area{margin-top:40px;text-align:center}
+  .cta{display:inline-block;
+    font-family:"Shippori Mincho",serif;font-size:17px;letter-spacing:.14em;
+    color:var(--night-1);background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+    padding:16px 48px;border-radius:40px;text-decoration:none;
+    box-shadow:0 10px 30px -8px rgba(205,171,107,.5);
+    transition:transform .25s ease, box-shadow .25s ease;}
+  .cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px -8px rgba(205,171,107,.6)}
+  .cta:focus-visible{outline:2px solid var(--night-2);outline-offset:3px}
+  .cta-note{display:block;margin-top:12px;font-size:12px;letter-spacing:.12em;color:var(--ink-soft)}
+
+  /* ---------- セクション共通 ---------- */
+  section{padding:74px 0}
+  .section-title{font-size:clamp(21px,5.4vw,27px);text-align:center;margin-bottom:14px;color:var(--night-2)}
+  .lead{font-family:"Shippori Mincho",serif;font-size:clamp(15px,4vw,16px);text-align:center;color:var(--ink-soft);margin-bottom:44px}
+  .lines p{margin:0;text-align:center}
+  .lines{font-size:16px;line-height:2.25}
+  .quiet{color:var(--ink-soft)}
+  .spacer{height:1.1em}
+
+  .divider{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 auto;max-width:var(--max);padding:0 26px}
+  .divider::before,.divider::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--rule),transparent)}
+  .divider .d-moon{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:inset -5px 0 0 0 rgba(12,16,32,.25)}
+
+  .band{background:var(--ivory-2)}
+
+  /* ---------- 声カード（実画像・マソンリー） ---------- */
+  .voices{background:radial-gradient(900px 420px at 50% -8%, rgba(205,171,107,.16), transparent 60%),linear-gradient(180deg,var(--night-2),var(--night-1))}
+  .voices .section-title{color:var(--ivory)}
+  .voices .lead{color:#cac4b4}
+  .voice-grid{columns:3;column-gap:18px;max-width:760px;margin:0 auto}
+  .voice-grid img{width:100%;display:block;margin:0 0 18px;border-radius:13px;
+    border:1px solid rgba(205,171,107,.22);
+    box-shadow:0 16px 34px -20px rgba(0,0,0,.85);break-inside:avoid}
+  @media (max-width:680px){.voice-grid{columns:2}}
+  @media (max-width:430px){.voice-grid{columns:1;max-width:300px}}
+
+  /* ---------- メニュー ---------- */
+  .menu-item{max-width:var(--max);margin:0 auto 46px;background:#fff;border:1px solid var(--rule);
+    border-radius:16px;padding:38px 34px;box-shadow:0 18px 40px -30px rgba(40,30,10,.5)}
+  .menu-no{font-family:"Shippori Mincho",serif;color:var(--gold);font-size:14px;letter-spacing:.14em;display:inline-block;margin-bottom:0}
+  .menu-head{display:flex;align-items:center;gap:11px;margin-bottom:8px}
+  .phase{width:25px;height:25px;flex:none;display:block}
+  .menu-item h3{font-size:21px;color:var(--night-2);margin-bottom:18px}
+  .menu-item p{font-size:15.5px;line-height:2.05;margin-bottom:1.05em;color:var(--ink)}
+  .menu-item p:last-child{margin-bottom:0}
+  .plan{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;border-top:1px dashed var(--rule);padding-top:16px;margin-top:8px}
+  .plan + .plan{border-top:none;padding-top:6px;margin-top:0}
+  .plan .pname{font-family:"Shippori Mincho",serif;color:var(--night-2);font-size:14.5px;min-width:8em}
+  .plan .pdesc{color:var(--ink-soft);font-size:14px}
+  .price-note{font-family:"Shippori Mincho",serif;text-align:center;color:var(--ink-soft);font-size:14px;letter-spacing:.04em;margin:8px 0 30px}
+
+  /* ---------- 月乃について ---------- */
+  .about{background:linear-gradient(180deg,var(--night-3),var(--night-1));color:var(--ivory);text-align:center}
+  .about .section-title{color:var(--ivory)}
+  .about .lines{color:#e6e1d4}
+  .about .quiet{color:#bfb9a9}
+
+  /* ---------- 最後 ---------- */
+  .closing{text-align:center;background:var(--ivory)}
+  .closing .verse{color:var(--ink);margin-top:0}
+  .closing .verse .soft{color:var(--ink-soft)}
+
+  .js .reveal{opacity:0;transform:translateY(16px);transition:opacity 1s ease, transform 1s ease;will-change:opacity,transform}
+  .js .reveal.is-visible{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+  footer{background:var(--night-1);color:#8a8678;text-align:center;padding:42px 22px;font-size:12px;letter-spacing:.1em}
+  footer .moon-glyph{width:1.1em;height:1.1em;margin-right:0}
+  .disclaimer{max-width:30em;margin:18px auto 0;font-size:12px;line-height:1.95;color:#979180;letter-spacing:.04em;font-weight:400}
+
+  @media (max-width:520px){
+    section{padding:58px 0}
+    .menu-item{padding:30px 24px}
+    .plan .pname{min-width:100%}
+  }
+</style>
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ========== ヒーロー ========== -->
+<header>
+  <div class="cover" role="img" aria-label="月の満ち欠けと夜空のカバー"></div>
+  <div class="hero-body">
+    <img class="avatar" src="images/avatar.jpg" alt="月乃">
+    <h1>月明かりの間へ、ようこそ</h1>
+    <div class="sign"><span class="moon-glyph"></span>月乃</div>
+    <p class="verse">
+      月乃です。<br>
+      ここは、<span class="soft">心と縁の満ち欠けを</span><br>
+      静かに見つめる場所です。<br><br>
+      恋愛のこと。人間関係のこと。<br>
+      仕事のこと。これからの流れのこと。<br>
+      <span class="soft">うまく言葉にできない気持ちも、<br>
+      まとまっていない迷いも、</span><br>
+      そのまま持ってきてください。
+    </p>
+    <div class="cta-area">
+      <a class="cta" href="https://lin.ee/VWugosX" target="_blank" rel="noopener"><span class="moon-glyph"></span>月乃に相談する</a>
+      <span class="cta-note">LINEにつながります</span>
+    </div>
+  </div>
+</header>
+
+<!-- ========== こんな夜に ========== -->
+<section class="reveal">
+  <div class="wrap">
+    <h2 class="section-title"><span class="moon-glyph"></span>こんな夜に、来てください</h2>
+    <div class="lines">
+      <p>相手の気持ちが分からない。</p>
+      <p>連絡が少なくなって不安になる。</p>
+      <p>本当は苦しいのに、平気なふりをしている。</p>
+      <p>人間関係で疲れている。</p>
+      <p>自分ばかり我慢している気がする。</p>
+      <p>待つべきか、手放すべきか迷っている。</p>
+      <p>頑張っているのに、心が満ちていかない。</p>
+      <div class="spacer"></div>
+      <p class="quiet">誰かに話せば、</p>
+      <p class="quiet">「考えすぎだよ」「早く忘れた方がいいよ」</p>
+      <p class="quiet">「もっと前向きに考えなよ」</p>
+      <p class="quiet">そんなふうに言われそうで、</p>
+      <p class="quiet">胸の奥にしまってきた気持ち。</p>
+      <div class="spacer"></div>
+      <p>月乃の鑑定では、その気持ちを急いで否定しません。</p>
+      <p>今の流れでは、あなたの心がどこで欠けていて、</p>
+      <p>どこに灯りが必要なのか。</p>
+      <p>その流れを、静かに見ていきます。</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider reveal"><span class="d-moon"></span></div>
+
+<!-- ========== お客様の声（実画像） ========== -->
+<section class="voices reveal">
+  <div class="wrap">
+    <h2 class="section-title"><span class="moon-glyph"></span>鑑定を受けてくださった方の声</h2>
+    <p class="lead">月明かりの下で交わした、静かな言葉。</p>
+    <div class="voice-grid">
+      <img src="images/voice-01.png" alt="お客様の声：今すぐ答えを出さなくてもいいのだと思えました">
+      <img src="images/voice-02.png" alt="お客様の声：読んだあと、少し呼吸がしやすくなりました">
+      <img src="images/voice-03.png" alt="お客様の声：自分がどうしたいのか、向き合えました">
+      <img src="images/voice-04.png" alt="お客様の声：少しだけ距離を置いて、落ち着いてみます">
+      <img src="images/voice-05.png" alt="お客様の声：職場での距離感を見直せました">
+      <img src="images/voice-06.png" alt="お客様の声：今は無理に動くより、流れを見直す時期">
+      <img src="images/voice-07.png" alt="お客様の声：見ないようにしていた気持ちに気づけました">
+      <img src="images/voice-08.png" alt="お客様の声：理由の分からない不安が和らぎました">
+      <img src="images/voice-09.png" alt="お客様の声：やさしい言葉が必要なところに届きました">
+      <img src="images/voice-10.png" alt="お客様の声：少しずつ、自分の心を見ていきます">
+    </div>
+  </div>
+</section>
+
+<!-- ========== こんな方が ========== -->
+<section class="band reveal">
+  <div class="wrap">
+    <h2 class="section-title"><span class="moon-glyph"></span>こんな方が来ています</h2>
+    <div class="lines">
+      <p>相手の気持ちが分からなくて苦しい方。</p>
+      <p>人間関係で気を遣いすぎてしまう方。</p>
+      <p>本音を飲み込むことが多い方。</p>
+      <p>動くべきか、待つべきか迷っている方。</p>
+      <p>自分の気持ちが分からなくなっている方。</p>
+      <p>手放したいのに、手放せない方。</p>
+      <div class="spacer"></div>
+      <p class="quiet">強く背中を押してほしいというより、</p>
+      <p class="quiet">今の心を静かに整理したい方に向いています。</p>
+      <p class="quiet">答えを急かされるより、</p>
+      <p class="quiet">自分の気持ちを受け止めながら進みたい方へ。</p>
+      <div class="spacer"></div>
+      <p>月乃の鑑定は、そんな方のための月明かりです。</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider reveal"><span class="d-moon"></span></div>
+
+<!-- ========== できること（メニュー） ========== -->
+<section class="reveal">
+  <div class="wrap" style="max-width:none;padding:0">
+    <h2 class="section-title"><span class="moon-glyph"></span>月明かりの間でできること</h2>
+    <p class="lead">今のあなたに合う灯りを、そっと選べます。</p>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-head"><svg class="phase" viewBox="0 0 32 32" aria-hidden="true"><defs><mask id="mc"><rect width="32" height="32" fill="#000"/><circle cx="16" cy="16" r="13" fill="#fff"/><circle cx="9" cy="16" r="13" fill="#000"/></mask></defs><circle cx="16" cy="16" r="13" fill="none" stroke="#cdab6b" stroke-opacity=".4"/><circle cx="16" cy="16" r="13" fill="#cdab6b" mask="url(#mc)"/></svg><span class="menu-no">ひとつめの灯り</span></div>
+    <h3>月読み鑑定文</h3>
+    <p>今のあなたの状態を知るための入口です。今の運気、心の満ち欠け、縁の状態、そしてこれから意識するとよい流れを静かに読み解いていきます。</p>
+    <p>今の流れでは、動く時なのか、待つ時なのか。整える時なのか、手放す時なのか。今の自分がどんな流れの中にいるのかを、静かに見ていきます。</p>
+    <p class="quiet">大きな悩みをすべて解き明かすというより、今の自分を見つめるための最初の月読み。迷いの入口で立ち止まっている方に向いています。</p>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-head"><svg class="phase" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="none" stroke="#cdab6b" stroke-opacity=".4"/><path d="M16 3a13 13 0 0 1 0 26z" fill="#cdab6b"/></svg><span class="menu-no">ふたつめの灯り</span></div>
+    <h3>深月鑑定文</h3>
+    <p>月読み鑑定文よりも深く、心、縁、運気、これからの流れを丁寧に読み解く鑑定です。</p>
+    <p>今の心の状態。相手との縁の満ち欠け。不安が生まれている理由。これからの流れ。動く時、待つ時、整える時、手放す時。表面の出来事だけでなく、その奥にある心の揺れや、今後の選択まで見つめていきます。</p>
+    <p class="quiet">月読み鑑定文が今の状態を知る入口なら、深月鑑定文は、その奥にある流れまで静かに照らし、これからどう向き合うと心が整いやすいのかを深く見ていく時間です。</p>
+  </div>
+
+  <div class="menu-item">
+    <div class="menu-head"><svg class="phase" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#cdab6b"/></svg><span class="menu-no">みっつめの灯り</span></div>
+    <h3>月守りの導き</h3>
+    <p>一度の鑑定で終わらせず、日々の迷いや心の揺れを、月の満ち欠けに合わせるように静かに整えていく時間です。</p>
+    <p>相手の言葉に不安になる日。返事を待ちながら、気持ちが乱れる夜。一度は整ったはずなのに、また迷いが戻ってくる時。そんな時に、今の流れを一緒に見つめながら、言葉をお届けします。</p>
+    <div class="plan"><span class="pname">新月　1か月</span><span class="pdesc">今の迷いを整え、最初の一歩を見つめる時間。</span></div>
+    <div class="plan"><span class="pname">半月　3か月</span><span class="pdesc">揺れながら変わっていく心と縁を、少し長く見守る時間。</span></div>
+    <div class="plan"><span class="pname">満月　6か月</span><span class="pdesc">恋愛、人間関係、仕事、運気の流れまで、じっくり整えていく時間。</span></div>
+  </div>
+
+  <p class="price-note">それぞれの鑑定の料金は、公式LINEにてお伝えしています。</p>
+  <div class="cta-area">
+    <a class="cta" href="https://lin.ee/VWugosX" target="_blank" rel="noopener"><span class="moon-glyph"></span>月乃に相談する</a>
+    <span class="cta-note">LINEにつながります</span>
+  </div>
+</section>
+
+<!-- ========== 月乃について ========== -->
+<section class="about reveal">
+  <div class="wrap">
+    <h2 class="section-title"><span class="moon-glyph"></span>月乃について</h2>
+    <div class="lines">
+      <p>月乃は、心と縁の満ち欠けを読む月読み師です。</p>
+      <p>強く導くというより、迷った夜道にそっと灯りを置くような鑑定を大切にしています。</p>
+      <p>月のリズムや、季節のめぐり、和暦の流れから、今のあなたを静かに読んでいます。</p>
+      <div class="spacer"></div>
+      <p class="quiet">不安な日。待ち続けてしまう日。</p>
+      <p class="quiet">手放したいのに手放せない日。もう少し信じたい日。</p>
+      <p class="quiet">何も決められないまま、立ち止まる日。</p>
+      <p>そのどれも、あなたの中にある大切な気持ちです。</p>
+      <div class="spacer"></div>
+      <p>今の流れでは何が見えているのか。どこで心が欠けているのか。</p>
+      <p>どんな言葉が、今のあなたに必要なのか。静かに、丁寧に、見ていきます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 迷っているあなたへ ========== -->
+<section class="closing reveal" id="contact">
+  <div class="wrap">
+    <h2 class="section-title"><span class="moon-glyph"></span>迷っているあなたへ</h2>
+    <p class="verse">
+      もし、あなたが今迷っているなら。<br>
+      <span class="soft">答えを急がなくても大丈夫です。<br>
+      うまく言葉にできなくても大丈夫です。</span><br><br>
+      恋愛のこと。人間関係のこと。<br>
+      仕事のこと。自分の心のこと。<br>
+      <span class="soft">まとまっていない気持ちのまま、<br>
+      そっと持ってきてください。</span><br><br>
+      月明かりの間で、今のあなたに流れているものを<br>
+      静かに読み解いていきます。
+    </p>
+    <div class="cta-area">
+      <a class="cta" href="https://lin.ee/VWugosX" target="_blank" rel="noopener"><span class="moon-glyph"></span>月乃に相談する</a>
+      <span class="cta-note">LINEにつながります</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="moon-glyph" aria-hidden="true"></span><br>
+  月明かりの間　月乃
+  <p class="disclaimer">鑑定は、迷いを整理し、今の心を静かに見つめるためのものです。医療・法律・経営などの専門的な判断に代わるものではありません。</p>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}})},{threshold:0.08,rootMargin:"0px 0px -8% 0px"});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
